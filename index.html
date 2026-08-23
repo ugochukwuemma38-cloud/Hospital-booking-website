@@ -3,8 +3,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title></title>
-    
+    <title>Ekpan General Hospital</title>
+    <meta name="description" content="Ekpan General Hospital in Warri, Delta State — quality healthcare with experienced doctors, modern facilities and 24/7 emergency care.">
+
+    <link rel="icon" type="image/jpeg" href="imageslogo.jpg">
+    <link rel="apple-touch-icon" href="imageslogo.jpg">
+
     <link
     href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
     rel="stylesheet">
@@ -19,25 +23,17 @@
     <div class="container-fluid">
     <!--group 1-->
 
-
-
-
-
     <div class="brand">
 
     <a href="#hero">
 
         <img src="imageslogo.jpg" alt="Ekpan General Hospital Logo">
 
-        <h1>Ekpan General Hospital</h1>
+        <span class="brand-name">Ekpan General Hospital</span>
 
     </a>
 
     </div>
-
-
-
-
 
 
      <!-- Hamburger button -->
@@ -56,62 +52,45 @@
             </button>
 
     <!--group 2 + group 3-->
-    <div class="collapse navbar-collapse" id="mainNavigation">     
-
-
-
-
-
+    <div class="collapse navbar-collapse" id="mainNavigation">
 
     <!--group 2-->
-    
 
     <nav>
 
         <ul class="navbar-nav ms-auto">
-         <li class="nav-items">   
+         <li class="nav-items">
 
          <a class="nav-link" href="#hero">Home</a>
 
          </li>
 
-
-
-
-
-         <li class="nav-items">        
+         <li class="nav-items">
     <a class="nav-link" href="#about">About Us</a>
          </li>
 
-         <li class="nav-items">   
+         <li class="nav-items">
     <a class="nav-link" href="#services">Services</a>
          </li>
 
+         <li class="nav-items">
 
-         <li class="nav-items">   
-
-    <a class="nav-link" href="#hours-location">Hours & Location</a>
+    <a class="nav-link" href="#hours-location">Hours &amp; Location</a>
          </li>
 
-
-         <li class="nav-items">   
+         <li class="nav-items">
     <a class="nav-link" href="#contact">Contact</a>
          </li>
 
-        </ul>     
+        </ul>
 
-
-
-        
     </nav>
-
-
 
     <!--group 3-->
     <div class="actions">
             <a href="tel:+2348168735458" class="phone">
 
-        📞 08168735458
+        <span aria-hidden="true">📞</span> 0816 873 5458
 
     </a>
 
@@ -121,20 +100,11 @@
 
     </a>
 
-
-
-
-
     </div>
 
     </div>
 
     </div>
-
-
-
-
-
 
 </header>
 
@@ -158,6 +128,10 @@
             Your Family.
         </h1>
 
+        <p class="hero-text">
+            Ready for a visit? Book an appointment today.
+        </p>
+
         <ul class="hero-features">
 
             <li>Experienced Doctors</li>
@@ -167,12 +141,6 @@
             <li>Modern Equipment</li>
 
         </ul>
-
-
-        <p class="hero-text">
-    Ready for a visit? Book an appointment today.
-</p>
-
 
         <a href="#appointment" class="hero-btn">
 
@@ -188,21 +156,11 @@
 
         <img
             src="e60d6010-dd32-4b3c-bad7-41f18c5857cf.png"
-            alt="Doctors attending to a patient">
+            alt="A staff member attending to a patient on the ward at Ekpan General Hospital">
 
     </div>
 
-
-
-
-
-
-
-
-
-
-
-</section>    
+</section>
 
 <!-- ===========================
         ABOUT SECTION
@@ -210,16 +168,17 @@
 
 <section class="about" id="about">
 
-        <div class="about-image">
+        <div class="about-image reveal">
 
         <img
             src="images.jpg"
-            alt="Ekpan General Hospital Staff">
+            loading="lazy"
+            alt="Staff of Ekpan General Hospital standing in front of the hospital signboard">
 
     </div>
 
 
-        <div class="about-content">
+        <div class="about-content reveal">
 
         <p class="about-title">
 
@@ -245,10 +204,10 @@
 
                 <ul class="about-features">
 
-                    <li>✔ Board Certified Doctors</li>
-                    <li>✔ Modern Medical Equipment</li>
-                    <li>✔ 24/7 Emergency Care</li>
-                    <li>✔ Patient-First Approach</li>
+                    <li><span class="check-icon" aria-hidden="true">&#10003;</span> Board Certified Doctors</li>
+                    <li><span class="check-icon" aria-hidden="true">&#10003;</span> Modern Medical Equipment</li>
+                    <li><span class="check-icon" aria-hidden="true">&#10003;</span> 24/7 Emergency Care</li>
+                    <li><span class="check-icon" aria-hidden="true">&#10003;</span> Patient-First Approach</li>
                 </ul>
 
     </div>
@@ -260,10 +219,10 @@
 
     <!--SERVICES CARD-->
 
-    
+
 <section class="services" id="services">
 
-    <div class="services-heading">
+    <div class="services-heading reveal">
 
         <h2>Our Medical Services</h2>
 
@@ -272,9 +231,16 @@
     </div>
 
 
-    <div class="featured-service">
+    <div class="featured-service reveal">
 
-    <img src="general-consultation.jpg" alt="General Consultation">
+    <div class="service-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M6 3v6a4 4 0 0 0 8 0V3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M6 3v6a4 4 0 0 1-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M14 9v3a6 6 0 0 0 6 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="20" cy="17" r="2.2" stroke="currentColor" stroke-width="1.6"/>
+        </svg>
+    </div>
 
     <h3>General Consultation</h3>
 
@@ -283,16 +249,22 @@
         treatment and routine health check-ups.
     </p>
 
-    <a href="#" class="service-btn">Learn More</a>
+    <a href="#appointment" class="service-btn">Book Now</a>
 
      </div>
 
 <div class="service-grid">
 
 
-    <div class="service-card">
+    <div class="service-card reveal">
 
-    <img src="pediatrics.jpg" alt="Pediatrics">
+    <div class="service-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="12" cy="6" r="3" stroke="currentColor" stroke-width="1.6"/>
+            <path d="M6 21c0-3.5 2.7-6 6-6s6 2.5 6 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+            <path d="M9 12.5c0 1.5 1.3 2.5 3 2.5s3-1 3-2.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+        </svg>
+    </div>
 
     <h3>Pediatrics</h3>
 
@@ -301,16 +273,20 @@
         infants, children and adolescents.
     </p>
 
-    <a href="#" class="service-btn">Learn More</a>
+    <a href="#appointment" class="service-btn">Book Now</a>
 
      </div>
 
 
 
 
-    <div class="service-card">
+    <div class="service-card reveal">
 
-    <img src="maternity.jpg" alt="Maternity Care">
+    <div class="service-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12 21s-7-4.4-7-9.6C5 8 7.2 6 9.6 6c1 0 2 .4 2.4 1.2C12.4 6.4 13.4 6 14.4 6 16.8 6 19 8 19 11.4 19 16.6 12 21 12 21Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+        </svg>
+    </div>
 
     <h3>Maternity Care</h3>
 
@@ -319,14 +295,20 @@
         for mothers and newborn babies.
     </p>
 
-    <a href="#" class="service-btn">Learn More</a>
+    <a href="#appointment" class="service-btn">Book Now</a>
      </div>
 
 
 
-    <div class="service-card">
+    <div class="service-card reveal">
 
-    <img src="laboratory.jpg" alt="Laboratory Services">
+    <div class="service-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M9 3h6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+            <path d="M10 3v6.2L5.5 17a2.6 2.6 0 0 0 2.3 3.9h8.4a2.6 2.6 0 0 0 2.3-3.9L14 9.2V3" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+            <path d="M7.5 15.5h9" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+        </svg>
+    </div>
 
     <h3>Laboratory Services</h3>
 
@@ -335,15 +317,20 @@
         to support accurate diagnosis.
     </p>
 
-    <a href="#" class="service-btn">Learn More</a>
+    <a href="#appointment" class="service-btn">Book Now</a>
 
      </div>
 
 
 
-    <div class="service-card">
+    <div class="service-card reveal">
 
-    <img src="emergency.jpg" alt="Emergency Care">
+    <div class="service-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12 3v6M9 6h6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+            <path d="M12 21c-3.5-2-8-5.4-8-10a5 5 0 0 1 8-4 5 5 0 0 1 8 4c0 4.6-4.5 8-8 10Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+        </svg>
+    </div>
 
     <h3>Emergency Care</h3>
 
@@ -352,7 +339,7 @@
         24 hours a day for urgent cases.
     </p>
 
-    <a href="#" class="service-btn">Learn More</a>
+    <a href="#appointment" class="service-btn">Book Now</a>
 
      </div>
 
@@ -366,135 +353,40 @@
 
 <section id="appointment">
 
-    <div class="description">
-        <h1>Appointment</h1>
-        <h2>Book a visit in two minutes</h2>
-        <p>Choose a department and a date--we will confirm your exact time by text within one business hours</p>
-
-
+    <div class="description reveal">
+        <span class="eyebrow">Appointment</span>
+        <h2>Request an Appointment</h2>
+        <p>Complete the form below and our team will review your request and contact you to confirm your appointment.</p>
     </div>
 
+    <div class="form-boxes reveal">
 
+        <div class="gform-wrapper">
+            <iframe
+                src="https://docs.google.com/forms/d/e/1FAIpQLSe35tvqV3QWI5cUD9zGadTmMGKE2_GUJEZchQ-OImfB-y7Sxg/viewform?embedded=true"
+                title="Ekpan General Hospital appointment request form"
+                loading="lazy">
+                Loading form…
+            </iframe>
+        </div>
 
-    <div class="form-boxes">
-
-        <form id="patientform" novalidate>
-
-
-            <div class="input">
-            <label for="fullname">Fullname</label>
-            <input type="text" id="fullname" placeholder="Emmanuel" required>
-            <span id="fullnameError" class=error-message></span>
-            </div>
-
-            <div class="input">
-
-            <label for="useremail">Email</label>
-            <input type="email" id="useremail" placeholder="you@book.com" required>
-            <span id="emailError" class="error-message"></span>
-            </div>
-
-
-            <div class="input">
-
-            <label for="prefereddate">Prefered-Date</label>
-            <input type="date" id="prefereddate" placeholder="mm/dd/yy" required>
-            <span id="dateError" class="error-message"></span>
-            </div>
-
-
-            <div id="input">
-            <label for="phone">Phone</label>
-            <input type="tel" id="phone" placeholder="08168734356" required>
-            <span id="phoneError" class="error-message"></span>
-            </div>
-
-
-
-
-            <div id="input">
-            <label for="department">Department</label>
-            <select id="department" required>
-                <option value="">Select department</option>
-                <option value="General Consulation">General Consulation</option>
-                <option value="Pediatrics">Pediatrics</option>
-                <option value="Maternity Care">Maternity Care</option>
-                <option value="Laboratory">Laboratory</option>
-                <option value="Emergency Care">Emergency Care</option>
-                <option value="Others">Others</option>
-
-            </select>
-                
-                
-
-
-
-
-            <span id="departmentError" class="error-message"></span>
-            </div>
-
-
-            <div  id="input">
-            <label for="preferedtime">Prefered-Time</label>
-            <input type="time" id="preferedtime" placeholder="Any time" required>
-            <span id="timeError" class="error-message"></span>
-            </div>
-
-
-            <div class="input">
-            <label for="reasonforvisit">Reason-For-Visit</label>
-            <textarea id="reasonforvisit" placeholder="A short note help us match you to the right specialist" required></textarea>
-            <span id="visitError" class="error-message"></span>
-            </div>
-
-
-
-
-            <div class="checkbox">
-
-                <div class="checkbox-wrapper">
-        <input type="checkbox" id="visit" name="visit">
-
-     <label for="visit">Im a new patient</label>
-     </div>
-     
-     </div>
-     
-     <button type="submit" id="ctabutton">Request appointment</button>
-     <span id="successmessage" class="successsent"></span>
-     
-
-        </form>
-
-
+        <p class="form-note">
+            Having trouble with the form? Call us at
+            <a href="tel:+2348168735458">0816 873 5458</a>.
+        </p>
 
     </div>
-
-
-
-
-
-
-
-
-
-
 
 </section>
-
-
-
-
-
 
 
 
 <section id="hours-location">
 
     <!-- LEFT: LOCATION CARD -->
-    <div class="location-card">
+    <div class="location-card reveal">
 
-        <span class="section-label">LOCATION</span>
+        <span class="section-label">Location</span>
 
         <h2>Find us easily</h2>
 
@@ -506,7 +398,7 @@
         <div class="location-info">
 
             <div class="location-item">
-                <span class="location-icon">📍</span>
+                <span class="location-icon" aria-hidden="true">📍</span>
 
                 <div>
                     <h3>Our address</h3>
@@ -518,17 +410,21 @@
             </div>
 
             <div class="location-item">
-                <span class="location-icon">📞</span>
+                <span class="location-icon" aria-hidden="true">📞</span>
 
                 <div>
                     <h3>Phone</h3>
-                    <p>0801 234 5678</p>
+                    <p><a href="tel:+2348012345678">0801 234 5678</a></p>
                 </div>
             </div>
 
         </div>
 
-        <a href="#" class="direction-btn">
+        <a
+            href="https://www.google.com/maps/search/?api=1&query=12+Hospital+Road%2C+Warri%2C+Delta+State%2C+Nigeria"
+            class="direction-btn"
+            target="_blank"
+            rel="noopener noreferrer">
             Get directions →
         </a>
 
@@ -536,9 +432,9 @@
 
 
     <!-- RIGHT: HOURS CARD -->
-    <div class="hours-card">
+    <div class="hours-card reveal">
 
-        <span class="section-label">HOURS OF OPENING</span>
+        <span class="section-label">Hours of Opening</span>
 
         <h2>When we're open</h2>
 
@@ -572,14 +468,14 @@
 
 
 
-<section id ="contact">
+<section id="contact">
 
 <footer class="footer">
 
     <div class="footer-content">
 
         <div class="footer-about">
-            <h2>Ekpan General Hospital</h2>
+            <h3>Ekpan General Hospital</h3>
 
             <p>
                 A calm, modern hospital providing quality healthcare
@@ -591,11 +487,11 @@
         <div class="footer-links">
             <h3>Departments</h3>
 
-            <a href="#">General Consultation</a>
-            <a href="#">Pediatrics</a>
-            <a href="#">Maternity Care</a>
-            <a href="#">Laboratory Services</a>
-            <a href="#">Emergency Care</a>
+            <a href="#services">General Consultation</a>
+            <a href="#services">Pediatrics</a>
+            <a href="#services">Maternity Care</a>
+            <a href="#services">Laboratory Services</a>
+            <a href="#services">Emergency Care</a>
         </div>
 
 
@@ -604,18 +500,16 @@
 
             <a href="#appointment">Book an appointment</a>
             <a href="#services">Services</a>
-            <a href="#hours-location">Hours-Location</a>
+            <a href="#hours-location">Hours &amp; Location</a>
         </div>
 
 
         <div class="footer-contact">
             <h3>Get in touch</h3>
 
-            <p>1200 Marina Health Way, San Mateo, CA 94402</p>
+            <p>12 Hospital Road, Warri, Delta State, Nigeria</p>
 
-            <p>(415) 555-0192</p>
-
-            <p>care@pulsehealth.org</p>
+            <p><a href="tel:+2348168735458">0816 873 5458</a></p>
 
             <p>Emergency department open 24 / 7</p>
         </div>
@@ -634,63 +528,7 @@
 
 </footer>
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 </section>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
     <script src="script.js"></script>

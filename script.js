@@ -1,125 +1,55 @@
-const patientForm = document.getElementById("patientform");
+// Close the mobile navigation menu automatically when a link is tapped.
+document.addEventListener("DOMContentLoaded", function () {
 
-const fullName = document.getElementById("fullname");
-const fullnameError = document.getElementById("fullnameError");
+    var collapseEl = document.getElementById("mainNavigation");
+    if (!collapseEl) return;
 
-const email = document.getElementById("useremail");
-const emailError = document.getElementById("emailError");
+    var navLinks = collapseEl.querySelectorAll(".nav-link, .appointment-btn");
 
-const preferedDate = document.getElementById("prefereddate");
-const dateError = document.getElementById("dateError");
-
-const phoneData = document.getElementById("phone");
-const phoneError = document.getElementById("phoneError");
-
-
-const departmentData = document.getElementById("department");
-const departmentError = document.getElementById("departmentError");
-
-
-const preferedtimeData= document.getElementById("preferedtime");
-const timeError = document.getElementById("timeError");
-
-const reasonforvisitData = document.getElementById("reasonforvisit");
-const visitError = document.getElementById("visitError");
-
-
-const successSent = document.getElementById("successmessage");
-
-
-
-
-
-
-
-patientForm.addEventListener("submit", function(event){
-
-
-    event.preventDefault();
-
-
-    let isValid = true;
-
-
-    fullnameError.textContent="";
-    emailError.textContent="";
-    dateError.textContent="";
-    phoneError.textContent="";
-    departmentError.textContent="";
-    timeError.textContent="";
-    visitError.textContent="";
-    successSent.textContent="";
-
-
-
-    const fullnameValue = fullname.value.trim();
-    const emailValue = useremail.value.trim();
-    const dateValue = prefereddate.value;
-    const phoneValue = phone.value.trim();
-    const departmentValue = department.value.trim();
-    const timeValue = preferedtime.value;
-    const visitValue = reasonforvisit.value.trim();
-
-
-
-
-
-    if(fullnameValue ===""){
-fullnameError.textContent = "These field is required";
-      isValid = false
-
-    }
-
-
-    if(emailValue ===""){
-        emailError.textContent = "These field is required"
-        isValid = false
-    }
-
-
-    if(dateValue ===""){
-        dateError.textContent = "These field is required"
-        isValid = false
-    }
-
-    if(phoneValue ===""){
-        phoneError.textContent = "These field is required"
-        isValid = false
-    }
-
-
-    if(departmentValue===""){
-        departmentError.textContent = "These field is required"
-        isValid = false
-    }
-
-
-    if(timeValue ===""){
-
-        timeError.textContent = "These field is required"
-        isValid = false
-    }
-
-
-    if(visitValue ===""){
-        visitError.textContent = "These field is required"
-        isValid = false
-    }
-
-
-    if(isValid){
-
-            successSent.innerHTML =  `
-        <p>Your appointment request has been received successfully.</p>
-        <p>We’ll contact you to confirm it.</p>
-    `;
-    patientForm.reset();
-
-    }
-
+    navLinks.forEach(function (link) {
+        link.addEventListener("click", function () {
+            if (collapseEl.classList.contains("show") && window.bootstrap) {
+                var instance = window.bootstrap.Collapse.getOrCreateInstance(collapseEl);
+                instance.hide();
+            }
+        });
+    });
 
 });
 
 
+// Reveal sections as they scroll into view. Skipped entirely for users
+// who prefer reduced motion — their content is already visible via CSS.
+document.addEventListener("DOMContentLoaded", function () {
 
+    var prefersReducedMotion = window.matchMedia &&
+        window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+    var revealEls = document.querySelectorAll(".reveal");
+    if (!revealEls.length) return;
+
+    if (prefersReducedMotion || !("IntersectionObserver" in window)) {
+        revealEls.forEach(function (el) {
+            el.classList.add("is-visible");
+        });
+        return;
+    }
+
+    var observer = new IntersectionObserver(function (entries, obs) {
+        entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+                entry.target.classList.add("is-visible");
+                obs.unobserve(entry.target);
+            }
+        });
+    }, {
+        threshold: 0.15,
+        rootMargin: "0px 0px -40px 0px"
+    });
+
+    revealEls.forEach(function (el) {
+        observer.observe(el);
+    });
+
+});
 
